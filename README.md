@@ -13,7 +13,7 @@ Used car pricing is often subjective, leading to lost margins or slow inventory 
 ---
 
 ## Data
-- **Source:** Kaggle – Used Cars Dataset
+- **Source:** Kaggle – [Used Cars Dataset](http://kaggle.com/datasets/harishkumardatalab/used-car-prediction-dataset)
 - **Size:** 99,187 records
 - **Target:** `price`
 
