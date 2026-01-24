@@ -65,7 +65,7 @@ log(price) ~ year * transmission + log(mileage) + tax + mpg + engineSize + fuelT
 
 ## Author
 **Tevin Billy Ochieng**  
-MSc Business Analytics | Data Analytics & Modeling Portfolio
+MSc Business Analytics | Data Analytics
 
 ---
 
